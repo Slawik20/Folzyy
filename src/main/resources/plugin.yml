@@ -1,0 +1,11 @@
+name: CustomProfileSystem
+version: 1.0
+main: com.folzyy.profilesystem.ProfilePlugin
+api-version: '1.21'
+author: Folzyy
+description: Професійна система профілів з асинхронною БД.
+
+commands:
+  balance:
+    description: Перевірити свій баланс монет.
+    usage: /balance
